@@ -2,16 +2,37 @@
 ---
 
 <section id="hero" class="w-full pt-4 pb-2">
-  <div class="hero-stage">
-    <div class="hero-bar">
-      <h1 class="hero-title">
-        the hacker club<span class="hidden sm:inline"> </span><br class="sm:hidden" /> of nitc :)
-      </h1>
+  <div class="hero-wrapper">
+    <div class="hero-stage">
+      <div class="hero-bar">
+        <h1 class="hero-title">
+          the hacker club<span class="hidden sm:inline"> </span><br class="sm:hidden" />of nitc :)
+        </h1>
+      </div>
+    </div>
+
+    <!-- Animated Bottom Border HUD -->
+    <div class="hero-hud">
+      <div class="hero-hud-line" aria-hidden="true"></div>
+      <div class="hero-hud-bar">
+        <span class="hero-hud-label">// EXECUTE</span>
+        <div class="hero-hud-right">
+          <span class="hero-hud-hint">[ TAP / CLICK TO RUN ]</span>
+          <a href="/about" class="hero-hud-cta">
+            [ ENTER_WHOAMI ]
+          </a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <style>
+  .hero-wrapper {
+    width: 100%;
+    max-width: 100%;
+  }
+
   .hero-stage {
     container-type: inline-size;
     position: relative;
@@ -28,8 +49,8 @@
       radial-gradient(ellipse at 50% 50%, rgba(0, 255, 65, 0.08), transparent 65%),
       #030705;
     border-top: 1px solid rgba(0, 255, 65, 0.15);
-    border-bottom: 1px solid rgba(0, 255, 65, 0.15);
-    border-radius: 6px;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
   }
 
   /* faint dot grid on the far left */
@@ -71,7 +92,7 @@
       inset 0 0 3cqw rgba(0, 255, 65, 0.08);
   }
 
-  /* barely-there inner edge (original shows only a faint second line) */
+  /* barely-there inner edge */
   .hero-bar::before {
     content: "";
     position: absolute;
@@ -91,13 +112,110 @@
     white-space: nowrap;
     text-align: center;
     color: var(--color-heading2, #7dff94);
-    /* soft glow, with only a hairline of red/blue fringing */
     text-shadow:
       -0.07cqw 0 rgba(255, 80, 90, 0.30),
       0.07cqw 0 rgba(70, 170, 255, 0.35),
       0 0 0.5cqw rgba(125, 255, 148, 0.75),
       0 0 1.4cqw rgba(0, 255, 65, 0.55),
       0 0 3cqw rgba(0, 255, 65, 0.30);
+  }
+
+  /* ── Bottom Animated HUD Bar ─────────────────────────────────── */
+  .hero-hud {
+    position: relative;
+    width: 100%;
+    font-family: "JetBrains Mono", ui-monospace, "Courier New", monospace;
+  }
+
+  .hero-hud-line {
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, var(--color-accent, #00ff41), rgba(0, 255, 65, 0.85));
+    box-shadow:
+      0 0 8px rgba(0, 255, 65, 0.8),
+      0 0 18px rgba(0, 255, 65, 0.35);
+    transform: scaleX(0);
+    transform-origin: left center;
+    animation: heroLineGrow 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.35s forwards;
+  }
+
+  .hero-hud-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-left: 0.25rem;
+  }
+
+  .hero-hud-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: rgba(181, 255, 202, 0.65);
+    opacity: 0;
+    transform: translateY(-4px);
+    animation: heroHudReveal 0.4s ease-out 0.75s forwards;
+  }
+
+  .hero-hud-right {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .hero-hud-hint {
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    color: rgba(181, 255, 202, 0.55);
+    opacity: 0;
+    transform: translateY(-4px);
+    animation: heroHudReveal 0.4s ease-out 0.85s forwards;
+  }
+
+  .hero-hud-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.45rem 1.25rem 0.42rem 1.55rem;
+    background: var(--color-accent, #00ff41);
+    color: #020503;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 14px 100%);
+    border-bottom-right-radius: 6px;
+    box-shadow: 0 4px 18px rgba(0, 255, 65, 0.4);
+    opacity: 0;
+    transform: translateY(-6px);
+    animation: heroHudReveal 0.4s ease-out 0.95s forwards;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  }
+
+  .hero-hud-cta:hover {
+    background: #3cfc7c;
+    box-shadow: 0 6px 24px rgba(0, 255, 65, 0.65);
+    filter: brightness(1.05);
+  }
+
+  @keyframes heroLineGrow {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  @keyframes heroHudReveal {
+    from {
+      opacity: 0;
+      transform: translateY(-5px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 
   @media (max-width: 639px) {
@@ -117,6 +235,15 @@
       line-height: 1.15;
       white-space: normal;
       text-align: left;
+    }
+
+    .hero-hud-hint {
+      display: none;
+    }
+
+    .hero-hud-cta {
+      padding: 0.4rem 1rem 0.38rem 1.35rem;
+      font-size: 0.7rem;
     }
   }
 </style>
