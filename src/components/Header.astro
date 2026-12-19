@@ -74,81 +74,81 @@ const isActive = (path: string) => {
                 <ul
                     id="menu-items"
                     class:list={[
-                        "mt-0 grid w-full grid-cols-2 place-content-center gap-2 pb-4 px-4 items-center font-mono",
+                        "mt-0 grid w-full grid-cols-1 gap-1.5 font-mono max-md:mt-1 max-md:mb-3 max-md:rounded-lg max-md:border-2 max-md:border-border/80 max-md:bg-[#050805]/95 max-md:p-3 max-md:shadow-[0_0_24px_rgba(0,255,65,0.12)]",
                         "hidden",
-                        "md:mt-0 md:flex md:w-auto md:gap-x-1.5 lg:gap-x-2.5 md:gap-y-0 md:pb-0 md:px-0",
+                        "md:mt-0 md:flex md:w-auto md:gap-x-1.5 lg:gap-x-2.5 md:gap-y-0 md:items-center",
                     ]}
                 >
-                    <li class="col-span-2 md:text-nowrap">
+                    <li class="md:text-nowrap">
                         <a
                             href="/posts"
                             class:list={[
-                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-2.5 py-1.5 md:py-1 text-center",
+                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-3 py-2.5 md:px-2.5 md:py-1 text-left md:text-center whitespace-nowrap",
                                 isActive("/posts")
-                                    ? "text-accent border border-accent bg-accent/5 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
-                                    : "text-foreground/80 hover:text-accent hover:border hover:border-accent/40 border border-transparent",
+                                    ? "text-accent border border-accent bg-accent/10 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
+                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-md:border-border/60 max-md:bg-black/40 md:border-transparent",
                             ]}
                         >
                             [ 01 // INTEL ]
                         </a>
                     </li>
-                    <li class="col-span-2 md:text-nowrap">
+                    <li class="md:text-nowrap">
                         <a
                             href="/events"
                             class:list={[
-                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-2.5 py-1.5 md:py-1 text-center",
+                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-3 py-2.5 md:px-2.5 md:py-1 text-left md:text-center whitespace-nowrap",
                                 isActive("/events")
-                                    ? "text-accent border border-accent bg-accent/5 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
-                                    : "text-foreground/80 hover:text-accent hover:border hover:border-accent/40 border border-transparent",
+                                    ? "text-accent border border-accent bg-accent/10 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
+                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-md:border-border/60 max-md:bg-black/40 md:border-transparent",
                             ]}
                         >
                             [ 02 // CTF &amp; OPS ]
                         </a>
                     </li>
-                    <li class="col-span-2 md:text-nowrap">
+                    <li class="md:text-nowrap">
                         <a
                             href="/team"
                             class:list={[
-                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-2.5 py-1.5 md:py-1 text-center",
+                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-3 py-2.5 md:px-2.5 md:py-1 text-left md:text-center whitespace-nowrap",
                                 isActive("/team")
-                                    ? "text-accent border border-accent bg-accent/5 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
-                                    : "text-foreground/80 hover:text-accent hover:border hover:border-accent/40 border border-transparent",
+                                    ? "text-accent border border-accent bg-accent/10 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
+                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-md:border-border/60 max-md:bg-black/40 md:border-transparent",
                             ]}
                         >
                             [ 03 // CREW ]
                         </a>
                     </li>
-                    <li class="col-span-2 md:text-nowrap">
+                    <li class="md:text-nowrap">
                         <a
                             href="/achievements"
                             class:list={[
-                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-2.5 py-1.5 md:py-1 text-center",
+                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-3 py-2.5 md:px-2.5 md:py-1 text-left md:text-center whitespace-nowrap",
                                 isActive("/achievements")
-                                    ? "text-accent border border-accent bg-accent/5 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
-                                    : "text-foreground/80 hover:text-accent hover:border hover:border-accent/40 border border-transparent",
+                                    ? "text-accent border border-accent bg-accent/10 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
+                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-md:border-border/60 max-md:bg-black/40 md:border-transparent",
                             ]}
                         >
                             [ 04 // HALL OF FAME ]
                         </a>
                     </li>
-                    <li class="col-span-2 md:text-nowrap">
+                    <li class="md:text-nowrap">
                         <a
                             href="/sponsors"
                             class:list={[
-                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-2.5 py-1.5 md:py-1 text-center",
+                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-3 py-2.5 md:px-2.5 md:py-1 text-left md:text-center whitespace-nowrap",
                                 isActive("/sponsors")
-                                    ? "text-accent border border-accent bg-accent/5 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
-                                    : "text-foreground/80 hover:text-accent hover:border hover:border-accent/40 border border-transparent",
+                                    ? "text-accent border border-accent bg-accent/10 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
+                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-md:border-border/60 max-md:bg-black/40 md:border-transparent",
                             ]}
                         >
                             [ 05 // SPONSORS ]
                         </a>
                     </li>
-                    <li class="col-span-2 md:text-nowrap">
+                    <li class="md:text-nowrap">
                         <a
                             href="/about"
                             class:list={[
-                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-2.5 py-1.5 md:py-1 text-center border text-accent",
+                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-3 py-2.5 md:px-2.5 md:py-1 text-left md:text-center whitespace-nowrap border text-accent",
                                 isActive("/about")
                                     ? "border-accent bg-accent/15 shadow-[0_0_16px_rgba(0,255,65,0.55)]"
                                     : "border-accent/70 bg-accent/10 shadow-[0_0_12px_rgba(0,255,65,0.35)] hover:border-accent hover:bg-accent/15 hover:shadow-[0_0_18px_rgba(0,255,65,0.55)]",
@@ -178,22 +178,22 @@ const isActive = (path: string) => {
                             </li>
                         )
                     }
-                    <li class="col-span-2 flex items-center justify-center">
-                        <LinkButton
+                    <li class="flex items-center justify-center">
+                        <a
                             href="/search"
                             class:list={[
-                                "focus-outline flex p-2 md:p-1 hover:text-accent",
+                                "focus-outline flex flex-row items-center justify-center gap-2 p-2 md:p-1 hover:text-accent max-md:w-full max-md:rounded-md max-md:border max-md:border-border/70 max-md:bg-black/40 max-md:py-2.5",
                                 {
                                     "[&>svg]:stroke-accent":
                                         isActive("/search"),
                                 },
                             ]}
-                            ariaLabel="search"
+                            aria-label="search"
                             title="Search"
                         >
-                            <IconSearch />
-                            <span class="sr-only">Search</span>
-                        </LinkButton>
+                            <IconSearch class="shrink-0" />
+                            <span class="md:sr-only text-xs font-mono text-heading2 whitespace-nowrap">SEARCH &gt;_</span>
+                        </a>
                     </li>
                     {
                         SITE.lightAndDarkMode && (

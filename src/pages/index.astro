@@ -122,9 +122,11 @@ const displayEvents = [...upcomingEvents, ...pastEvents].slice(0, 4);
                     </h3>
                   </a>
 
-                  <p class="text-xs text-foreground/80 leading-relaxed mb-4 line-clamp-3 break-words">
-                    {event.body || "Join us for an in-depth technical exploration and hands-on laboratory exercises."}
-                  </p>
+                  {event.data.description && (
+                    <p class="text-xs text-foreground/80 leading-relaxed mb-4 line-clamp-3 break-words">
+                      {event.data.description}
+                    </p>
+                  )}
                 </div>
 
                 <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t-2 border-border/40 text-xs font-mono">

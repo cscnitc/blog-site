@@ -35,6 +35,7 @@ const events = defineCollection({
 	loader: glob({ pattern: "**/[^_]*.md", base: `./${EVENTS_PATH}` }),
 	schema: z.object({
 		title: z.string(),
+		description: z.string().optional(),
 		date: z.string(),
 		time: z.string().optional(),
 		venue: z.string().optional(),
