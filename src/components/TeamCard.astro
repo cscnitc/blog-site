@@ -8,6 +8,8 @@ import LinkedInIcon from "../assets/icons/IconLinkedin.svg";
 const tier = "tier" in member ? member.tier : "alumni";
 const isExec = tier === "exec";
 const isHead = tier === "head";
+const isAlumni = tier === "alumni";
+const avatar = !isAlumni ? member.avatar : undefined;
 const roleLines = "role" in member ? member.role.split("\n") : [];
 
 const cardClasses = isExec
@@ -23,30 +25,31 @@ const cardClasses = isExec
     cardClasses,
   ]}
 >
-  <!-- Fixed 1:1 Square Portrait (uniform across all cards) -->
-  <div class="relative aspect-square w-full shrink-0 overflow-hidden bg-black/60">
-    {
-      typeof member.avatar === "string" ? (
-        <img
-          class="!h-full !w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-          src={member.avatar}
-          alt={member.name}
-          loading="eager"
-        />
-      ) : (
-        <Image
-          class="!h-full !w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-          src={member.avatar}
-          alt={member.name}
-          loading="eager"
-        />
-      )
-    }
-    <div
-      class="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#050805] to-transparent"
-      aria-hidden="true"
-    />
-  </div>
+  {avatar && (
+    <div class="relative aspect-square w-full shrink-0 overflow-hidden bg-black/60">
+      {
+        typeof avatar === "string" ? (
+          <img
+            class="!h-full !w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+            src={avatar}
+            alt={member.name}
+            loading="eager"
+          />
+        ) : (
+          <Image
+            class="!h-full !w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+            src={avatar}
+            alt={member.name}
+            loading="eager"
+          />
+        )
+      }
+      <div
+        class="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#050805] to-transparent"
+        aria-hidden="true"
+      />
+    </div>
+  )}
 
   <!-- Info Block (clean, no extra boxes) -->
   <div class="flex flex-1 flex-col justify-between p-3 sm:p-4">

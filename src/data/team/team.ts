@@ -37,7 +37,7 @@ export interface TeamMember {
 
 export interface AlumniMember {
     name: string;
-    avatar: ImageMetadata | string;
+    avatar?: ImageMetadata | string;
     github?: string;
     website?: string;
     linkedIn?: string;
@@ -285,17 +285,30 @@ export const team: TeamMember[] = [
 export const alumni: AlumniMember[] = [
     {
         name: "Bhaskar Pal",
-        avatar: Avatar,
         linkedIn: "https://www.linkedin.com/in/bhaskar-pal-9447ba296/",
     },
     {
         name: "YELAMARTHY SHRADDHA",
-        avatar: Avatar,
         linkedIn: "https://www.linkedin.com/in/yelamarthy-shraddha-36b938280/",
     },
     {
         name: "Jaefar Shameem",
-        avatar: Avatar,
         linkedIn: "https://www.linkedin.com/in/jaefar-shameem-290b601b9/",
+    },
+    {
+        name: "Sahil Muhammed",
+        linkedIn: "https://www.linkedin.com/in/sahilmuhammed",
+    },
+    {
+        name: "Rehan Tadpatri",
+        linkedIn: "https://www.linkedin.com/in/%D8%B1%DB%8C%D8%AD%D8%A7%D9%86/",
+    },
+    {
+        name: "Shiva Kumar Gulapala",
+        linkedIn: "https://www.linkedin.com/in/shivagulapala/",
+    },
+    {
+        name: "Renish Dsouza",
+        linkedIn: "https://www.linkedin.com/in/renish-dsouza/",
     },
 ];

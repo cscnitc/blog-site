@@ -37,14 +37,14 @@ const isActive = (path: string) => {
     </a>
     <div
         id="nav-container"
-        class="mx-auto flex w-full max-w-full flex-col items-center justify-between md:flex-row px-2.5 sm:px-5 xl:px-8"
+        class="mx-auto flex w-full max-w-full flex-col items-center justify-between min-[1000px]:flex-row px-2.5 sm:px-5 xl:px-8"
     >
         <div
             id="top-nav-wrap"
-            class="flex w-full flex-col bg-background md:flex-row md:items-center md:justify-between md:gap-4"
+            class="flex w-full flex-col bg-background min-[1000px]:flex-row min-[1000px]:items-center min-[1000px]:justify-between min-[1000px]:gap-4"
         >
             <div
-                class="flex w-full md:w-auto md:shrink-0 items-center justify-between py-3 px-0 gap-4 md:py-5"
+                class="flex w-full min-[1000px]:w-auto min-[1000px]:shrink-0 items-center justify-between py-3 px-0 gap-4 min-[1000px]:py-5"
             >
                 <a href="/" class="shrink-0 flex items-center">
                     <Image
@@ -52,13 +52,13 @@ const isActive = (path: string) => {
                         alt="CSC Logo"
                         width={240}
                         height={34}
-                        class="h-8 w-auto lg:h-10 shrink-0"
+                        class="h-8 xl:h-9 w-auto shrink-0"
                         loading="eager"
                     />
                 </a>
                 <button
                     id="menu-btn"
-                    class="focus-outline shrink-0 p-2 md:hidden"
+                    class="focus-outline shrink-0 p-2 min-[1000px]:hidden"
                     aria-label="Open Menu"
                     aria-expanded="false"
                     aria-controls="menu-items"
@@ -69,92 +69,92 @@ const isActive = (path: string) => {
             </div>
             <nav
                 id="nav-menu"
-                class="w-full md:w-auto md:flex-1 md:min-w-0 md:flex md:flex-row md:justify-end md:items-center md:space-x-2 md:py-0"
+                class="w-full min-[1000px]:w-auto min-[1000px]:flex-1 min-[1000px]:min-w-0 min-[1000px]:flex min-[1000px]:flex-row min-[1000px]:justify-end min-[1000px]:items-center min-[1000px]:space-x-2 min-[1000px]:py-0"
             >
                 <ul
                     id="menu-items"
                     class:list={[
-                        "mt-0 grid w-full grid-cols-1 gap-1.5 font-mono max-md:mt-1 max-md:mb-3 max-md:rounded-lg max-md:border-2 max-md:border-border/80 max-md:bg-[#050805]/95 max-md:p-3 max-md:shadow-[0_0_24px_rgba(0,255,65,0.12)]",
+                        "mt-0 grid w-full grid-cols-1 gap-1.5 font-mono max-[999px]:mt-1 max-[999px]:mb-3 max-[999px]:rounded-lg max-[999px]:border-2 max-[999px]:border-border/80 max-[999px]:bg-[#050805]/95 max-[999px]:p-3 max-[999px]:shadow-[0_0_24px_rgba(0,255,65,0.12)]",
                         "hidden",
-                        "md:mt-0 md:flex md:w-auto md:gap-x-1.5 lg:gap-x-2.5 md:gap-y-0 md:items-center",
+                        "min-[1000px]:mt-0 min-[1000px]:flex min-[1000px]:w-auto min-[1000px]:gap-x-1.5 xl:gap-x-2 min-[1000px]:gap-y-0 min-[1000px]:items-center",
                     ]}
                 >
-                    <li class="md:text-nowrap">
+                    <li class="min-[1000px]:text-nowrap">
                         <a
                             href="/posts"
                             class:list={[
-                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-3 py-2.5 md:px-2.5 md:py-1 text-left md:text-center whitespace-nowrap",
+                                "block font-mono text-xs min-[1400px]:text-sm font-medium transition-all rounded-md px-3 py-2.5 min-[1000px]:px-2.5 min-[1000px]:py-1 text-left min-[1000px]:text-center whitespace-nowrap",
                                 isActive("/posts")
                                     ? "text-accent border border-accent bg-accent/10 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
-                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-md:border-border/60 max-md:bg-black/40 md:border-transparent",
+                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-[999px]:border-border/60 max-[999px]:bg-black/40 min-[1000px]:border-transparent",
                             ]}
                         >
-                            [ 01 // INTEL ]
+                            [ <span class="max-[999px]:inline hidden min-[1360px]:inline">01 </span><span class="max-[999px]:inline hidden min-[1180px]:inline">// </span>INTEL ]
                         </a>
                     </li>
-                    <li class="md:text-nowrap">
+                    <li class="min-[1000px]:text-nowrap">
                         <a
                             href="/events"
                             class:list={[
-                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-3 py-2.5 md:px-2.5 md:py-1 text-left md:text-center whitespace-nowrap",
+                                "block font-mono text-xs min-[1400px]:text-sm font-medium transition-all rounded-md px-3 py-2.5 min-[1000px]:px-2.5 min-[1000px]:py-1 text-left min-[1000px]:text-center whitespace-nowrap",
                                 isActive("/events")
                                     ? "text-accent border border-accent bg-accent/10 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
-                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-md:border-border/60 max-md:bg-black/40 md:border-transparent",
+                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-[999px]:border-border/60 max-[999px]:bg-black/40 min-[1000px]:border-transparent",
                             ]}
                         >
-                            [ 02 // CTF &amp; OPS ]
+                            [ <span class="max-[999px]:inline hidden min-[1360px]:inline">02 </span><span class="max-[999px]:inline hidden min-[1180px]:inline">// </span>CTF &amp; OPS ]
                         </a>
                     </li>
-                    <li class="md:text-nowrap">
+                    <li class="min-[1000px]:text-nowrap">
                         <a
                             href="/team"
                             class:list={[
-                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-3 py-2.5 md:px-2.5 md:py-1 text-left md:text-center whitespace-nowrap",
+                                "block font-mono text-xs min-[1400px]:text-sm font-medium transition-all rounded-md px-3 py-2.5 min-[1000px]:px-2.5 min-[1000px]:py-1 text-left min-[1000px]:text-center whitespace-nowrap",
                                 isActive("/team")
                                     ? "text-accent border border-accent bg-accent/10 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
-                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-md:border-border/60 max-md:bg-black/40 md:border-transparent",
+                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-[999px]:border-border/60 max-[999px]:bg-black/40 min-[1000px]:border-transparent",
                             ]}
                         >
-                            [ 03 // CREW ]
+                            [ <span class="max-[999px]:inline hidden min-[1360px]:inline">03 </span><span class="max-[999px]:inline hidden min-[1180px]:inline">// </span>CREW ]
                         </a>
                     </li>
-                    <li class="md:text-nowrap">
+                    <li class="min-[1000px]:text-nowrap">
                         <a
                             href="/achievements"
                             class:list={[
-                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-3 py-2.5 md:px-2.5 md:py-1 text-left md:text-center whitespace-nowrap",
+                                "block font-mono text-xs min-[1400px]:text-sm font-medium transition-all rounded-md px-3 py-2.5 min-[1000px]:px-2.5 min-[1000px]:py-1 text-left min-[1000px]:text-center whitespace-nowrap",
                                 isActive("/achievements")
                                     ? "text-accent border border-accent bg-accent/10 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
-                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-md:border-border/60 max-md:bg-black/40 md:border-transparent",
+                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-[999px]:border-border/60 max-[999px]:bg-black/40 min-[1000px]:border-transparent",
                             ]}
                         >
-                            [ 04 // HALL OF FAME ]
+                            [ <span class="max-[999px]:inline hidden min-[1360px]:inline">04 </span><span class="max-[999px]:inline hidden min-[1180px]:inline">// </span>HALL OF FAME ]
                         </a>
                     </li>
-                    <li class="md:text-nowrap">
+                    <li class="min-[1000px]:text-nowrap">
                         <a
                             href="/sponsors"
                             class:list={[
-                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-3 py-2.5 md:px-2.5 md:py-1 text-left md:text-center whitespace-nowrap",
+                                "block font-mono text-xs min-[1400px]:text-sm font-medium transition-all rounded-md px-3 py-2.5 min-[1000px]:px-2.5 min-[1000px]:py-1 text-left min-[1000px]:text-center whitespace-nowrap",
                                 isActive("/sponsors")
                                     ? "text-accent border border-accent bg-accent/10 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
-                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-md:border-border/60 max-md:bg-black/40 md:border-transparent",
+                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-[999px]:border-border/60 max-[999px]:bg-black/40 min-[1000px]:border-transparent",
                             ]}
                         >
-                            [ 05 // SPONSORS ]
+                            [ <span class="max-[999px]:inline hidden min-[1360px]:inline">05 </span><span class="max-[999px]:inline hidden min-[1180px]:inline">// </span>SPONSORS ]
                         </a>
                     </li>
-                    <li class="md:text-nowrap">
+                    <li class="min-[1000px]:text-nowrap">
                         <a
                             href="/about"
                             class:list={[
-                                "block font-mono text-xs lg:text-sm font-medium transition-all rounded-md px-3 py-2.5 md:px-2.5 md:py-1 text-left md:text-center whitespace-nowrap border text-accent",
+                                "block font-mono text-xs min-[1400px]:text-sm font-medium transition-all rounded-md px-3 py-2.5 min-[1000px]:px-2.5 min-[1000px]:py-1 text-left min-[1000px]:text-center whitespace-nowrap border text-accent",
                                 isActive("/about")
                                     ? "border-accent bg-accent/15 shadow-[0_0_16px_rgba(0,255,65,0.55)]"
                                     : "border-accent/70 bg-accent/10 shadow-[0_0_12px_rgba(0,255,65,0.35)] hover:border-accent hover:bg-accent/15 hover:shadow-[0_0_18px_rgba(0,255,65,0.55)]",
                             ]}
                         >
-                            [ 06 // WHOAMI ]
+                            [ <span class="max-[999px]:inline hidden min-[1360px]:inline">06 </span><span class="max-[999px]:inline hidden min-[1180px]:inline">// </span>WHOAMI ]
                         </a>
                     </li>
                     {
@@ -163,7 +163,7 @@ const isActive = (path: string) => {
                                 <LinkButton
                                     href="/archives"
                                     class:list={[
-                                        "focus-outline flex justify-center p-3 md:p-1",
+                                        "focus-outline flex justify-center p-3 min-[1000px]:p-1",
                                         {
                                             "active-nav [&>svg]:stroke-accent":
                                                 isActive("/archives"),
@@ -172,8 +172,8 @@ const isActive = (path: string) => {
                                     ariaLabel="archives"
                                     title="Archives"
                                 >
-                                    <IconArchive class="hidden md:inline-block" />
-                                    <span class="md:sr-only">Archives</span>
+                                    <IconArchive class="hidden min-[1000px]:inline-block" />
+                                    <span class="min-[1000px]:sr-only">Archives</span>
                                 </LinkButton>
                             </li>
                         )
@@ -182,7 +182,7 @@ const isActive = (path: string) => {
                         <a
                             href="/search"
                             class:list={[
-                                "focus-outline flex flex-row items-center justify-center gap-2 p-2 md:p-1 hover:text-accent max-md:w-full max-md:rounded-md max-md:border max-md:border-border/70 max-md:bg-black/40 max-md:py-2.5",
+                                "focus-outline flex flex-row items-center justify-center gap-2 p-2 min-[1000px]:p-1 hover:text-accent max-[999px]:w-full max-[999px]:rounded-md max-[999px]:border max-[999px]:border-border/70 max-[999px]:bg-black/40 max-[999px]:py-2.5",
                                 {
                                     "[&>svg]:stroke-accent":
                                         isActive("/search"),
@@ -192,7 +192,7 @@ const isActive = (path: string) => {
                             title="Search"
                         >
                             <IconSearch class="shrink-0" />
-                            <span class="md:sr-only text-xs font-mono text-heading2 whitespace-nowrap">SEARCH &gt;_</span>
+                            <span class="min-[1000px]:sr-only text-xs font-mono text-heading2 whitespace-nowrap">SEARCH &gt;_</span>
                         </a>
                     </li>
                     {
