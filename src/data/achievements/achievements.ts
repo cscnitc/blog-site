@@ -40,6 +40,10 @@ export const achievements: Achievement[] = [
       {
         label: "LinkedIn Post",
         url: "https://www.linkedin.com/posts/cscnitc_ches2026-hardwaresecurity-cryptography-activity-7519087824969736193-Ux9K"
+      },
+      {
+        label:"Poster",
+        url: "https://drive.google.com/file/d/1z-dnd7_2bib1PIRiK-hHSYSk7A8gmW-J/view?usp=sharing"
       }
     ]
   },
