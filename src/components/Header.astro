@@ -148,10 +148,10 @@ const isActive = (path: string) => {
                         <a
                             href="/about"
                             class:list={[
-                                "block font-mono text-xs min-[1400px]:text-sm font-medium transition-all rounded-md px-3 py-2.5 min-[1000px]:px-2.5 min-[1000px]:py-1 text-left min-[1000px]:text-center whitespace-nowrap border text-accent",
+                                "block font-mono text-xs min-[1400px]:text-sm font-medium transition-all rounded-md px-3 py-2.5 min-[1000px]:px-2.5 min-[1000px]:py-1 text-left min-[1000px]:text-center whitespace-nowrap",
                                 isActive("/about")
-                                    ? "border-accent bg-accent/15 shadow-[0_0_16px_rgba(0,255,65,0.55)]"
-                                    : "border-accent/70 bg-accent/10 shadow-[0_0_12px_rgba(0,255,65,0.35)] hover:border-accent hover:bg-accent/15 hover:shadow-[0_0_18px_rgba(0,255,65,0.55)]",
+                                    ? "text-accent border border-accent bg-accent/10 shadow-[0_0_10px_rgba(0,255,65,0.4)]"
+                                    : "text-foreground/85 hover:text-accent hover:border hover:border-accent/40 border max-[999px]:border-border/60 max-[999px]:bg-black/40 min-[1000px]:border-transparent",
                             ]}
                         >
                             [ <span class="max-[999px]:inline hidden min-[1360px]:inline">06 </span><span class="max-[999px]:inline hidden min-[1180px]:inline">// </span>WHOAMI ]
